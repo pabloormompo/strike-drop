@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRIKE DROP - Atencion al cliente</title>
+</head>
+<body>
+    <header>
+        <h1>STRIKE DROP</h1>
+        <h2>Atencion al cliente</h2>
+        <h3>Estamos aquí para ayudarte con tu pedido.</h3>
+    </header>
+    <hr>
+
+    <main>
+        <section>
+            <h2>Formulario de contacto</h2>
+            <p>Rellena los siguientes campos para enviarnos tu consulta.</p>
+            <form action="/consulta" method="post">
+                <fieldset>
+                    <legend><strong>Datos personales</strong></legend>
+
+                    <label for="Nombre">Nombre</label>
+                    <input id="Nombre" name="nombre" type="text" minlength="1" maxlength="100" placeholder="Pablo" required>
+            
+                    <br>
+            
+                    <label for="Apellidos">Apellidos</label>
+                    <input id="Apellidos" name="apellidos" type="text" minlength="1" maxlength="100" placeholder="Ordiñana Mompó" required>
+            
+                    <br>
+            
+                    <label for="Email">Email</label>
+                    <input id="Email" name="email" type="email" placeholder="pablo@gmail.com" required>
+            
+                    <br>
+            
+                    <label for="Telefono">Telefono</label>
+                    <input id="Telefono" name="telefono" type="tel" pattern="[0-9]{9}" placeholder="651634709">
+            
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend><strong>Información del pedido</strong></legend>
+
+                    <label for="N-Pedido">Numero de pedido</label>
+                    <input id="N-Pedido" name="numero_pedido" type="text" pattern="[0-9]{8}" placeholder="00000001" aria-describedby="ayuda-npedido" required>
+                    <p id="ayuda-npedido">Introduce el numero de pedido de 8 digitos</p>
+            
+                    <br>
+            
+                    <label for="Motivo">Motivo de Consulta</label>
+                    <input id="Motivo" name="motivo" type="text" minlength="1" maxlength="200" placeholder="El motivo de mi consulta es..." required>
+            
+                </fieldset>
+            
+                    <button type="submit">Enviar formulario</button>
+                    <button type="reset">Vaciar formulario</button>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>STRIKE DROP - Atencion al cliente</p>
+        <p>Gracias por confiar en nosotros</p>
+    </footer>
+
+</body>
+</html>

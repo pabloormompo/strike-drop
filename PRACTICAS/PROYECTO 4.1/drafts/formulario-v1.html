@@ -1,0 +1,31 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRIKE DROP</title>
+</head>
+<body>
+    <form action="consulta" method="get">
+        <label for="Nombre">Nombre</label>
+        <input id="Nombre" name="nombre" type="text" required>
+        <br>
+        <label for="Apellidos">Apellidos</label>
+        <input id="Apellidos" name="apellidos" type="text" required>
+        <br>
+        <label for="Email">Email</label>
+        <input id="Email" name="email" type="email" required>
+        <br>
+        <label for="Telefono">Telefono</label>
+        <input id="Telefono" name="telefono" type="tel" pattern="[0-9]{9}">
+        <br>
+        <label for="N-Pedido">Numero de pedido</label>
+        <input id="N-Pedido" name="numero pedido" type="number" required>
+        <br>
+        <label for="Motivo">Motivo de tu consulta</label>
+        <input id="Motivo" name="motivo" type="text" required>
+        <br>
+        <button type="submit">Enviar formulario</button>
+        <button type="reset">Vaciar formulario</button>
+    </form>
+</body>
+</html>
